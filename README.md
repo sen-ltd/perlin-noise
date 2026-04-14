@@ -68,3 +68,10 @@ divides by the total amplitude so the result stays in [−1, 1].
 ## License
 
 MIT — © 2026 SEN LLC (SEN 合同会社)
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/perlin-noise/
+- 📝 dev.to: https://dev.to/sendotltd/implementing-ken-perlins-1983-noise-algorithm-with-terrain-and-marble-presets-4k93
+<!-- /sen-publish:links -->
